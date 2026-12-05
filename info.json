@@ -1,0 +1,19 @@
+{
+	"name": "E2EE",
+	"description": "This plugin allows E2EE messages",
+	"authors": [
+		"Wissididom"
+	],
+	"homepage": "https://github.com/Wissididom",
+	"tags": [
+		"E2EE",
+		"cryptography"
+	],
+	"version": "0.0.0",
+	"license": "MIT",
+	"permissions": [
+		{
+			"type": "Network"
+		}
+	]
+}
